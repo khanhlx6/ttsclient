@@ -10,7 +10,8 @@
 [Italiano](/docs_i18n/README_it.md)/
 [Latina](/docs_i18n/README_la.md)/
 [Bahasa Melayu](/docs_i18n/README_ms.md)/
-[Русский](/docs_i18n/README_ru.md) 
+[Русский](/docs_i18n/README_ru.md) /
+[Tiếng Việt](/docs_i18n/README_vi.md) 
   *日本語以外は機械翻訳です。
 
 TTSClient

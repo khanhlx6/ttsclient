@@ -5,7 +5,8 @@
         "ja",
         "ko",
         "zh",
-        "yue"
+        "yue",
+        "vi"
     ],
     "inputChunkSec": [
         0.05,
